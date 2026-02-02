@@ -1,0 +1,7 @@
+{
+  "name": "Copy of AUTONYX 3.0 | The Invisible Architect",
+  "description": "An autonomous self-healing DevOps agent leveraging Gemini 3 Pro for recursive reasoning, hotpatching, and neural memory synthesis. Winner submission for Agentic 3.0.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
